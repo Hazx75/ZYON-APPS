@@ -1,1 +1,11 @@
-
+{
+  "app": "ZYON APPS",
+  "latest_version": "2.0.0",
+  "min_supported_version": "2.0.0",
+  "force_update": false,
+  "maintenance": false,
+  "maintenance_message": "",
+  "announcement": "",
+  "update_url": "",
+  "updated_at": "2026-12-03T00:00:00+07:00"
+}
